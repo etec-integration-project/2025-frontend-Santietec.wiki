@@ -1,6 +1,6 @@
 # Santiago Marthi Wiki
 
-Bienvenido a la Wiki del servicio de integración con MercadoPago de UM Tesorería.
+Bienvenido a la Wiki de Santiago Marthi
 
 ## Navegación Rápida
 
